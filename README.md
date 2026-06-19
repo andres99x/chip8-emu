@@ -26,3 +26,12 @@ java -jar target/chip8-0.0.1-SNAPSHOT.jar <path-to-rom>
 ```bash
 java -jar target/chip8-0.0.1-SNAPSHOT.jar roms/IBM
 ```
+
+## Project structure
+
+| Class | Responsibility |
+|-------|----------------|
+| `Main` | Entry point — loads the ROM and starts the emulator loop. |
+| `Cpu` | Decodes and executes CHIP-8 opcodes; manages registers, stack, and timers. |
+| `Memory` | Wraps the 4 KB address space and handles read/write operations. |
+| `Screen` | Renders the 64×32 pixel display and handles sprite drawing. |
